@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  OnCampus app icon foreground.
+  Visual: three concentric "signal" arcs over a central dot — evokes
+  the broadcast / live-signal nature of the app.
+  ViewBox is 108x108 (standard adaptive-icon foreground); the safe area
+  is 66x66 centered, so all visible elements stay inside that box.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Center dot -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,62
+                          a6,6 0 1 0 0.001,0 z" />
+
+    <!-- Inner arc -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"
+        android:pathData="M42,55
+                          a14,14 0 0 1 24,0" />
+
+    <!-- Middle arc -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"
+        android:pathData="M34,49
+                          a24,24 0 0 1 40,0" />
+
+    <!-- Outer arc -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"
+        android:pathData="M26,43
+                          a34,34 0 0 1 56,0" />
+</vector>

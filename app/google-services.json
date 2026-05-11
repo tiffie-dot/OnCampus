@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "668151347428",
+    "project_id": "my-awesome-project-55",
+    "storage_bucket": "my-awesome-project-55.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:668151347428:android:ccd1fd403ee388bce0d4f1",
+        "android_client_info": {
+          "package_name": "com.batya.oncampus"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA8JyhK8c5s8B6q9vpF1MgikrRquqkEFh4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

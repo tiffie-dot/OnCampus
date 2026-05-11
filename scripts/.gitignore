@@ -1,0 +1,4 @@
+# Don't commit secrets or installed dependencies.
+serviceAccountKey.json
+node_modules/
+package-lock.json

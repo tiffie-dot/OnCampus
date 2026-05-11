@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+      Base XML theme used before Compose takes over (e.g. the splash window).
+      Compose's MaterialTheme handles the rest at runtime via OnCampusTheme.
+    -->
+    <style name="Theme.OnCampus" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+</resources>
